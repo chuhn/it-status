@@ -4,16 +4,16 @@
     "url": "https://www.gsi.de",
     "icon": "https://icons.duckduckgo.com/ip3/www.gsi.de.ico",
     "slug": "gsi-de",
-    "status": "down",
-    "uptime": "99.28%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.16%",
-    "uptimeYear": "99.50%",
-    "time": 1522,
-    "timeDay": 1589,
-    "timeWeek": 1352,
-    "timeMonth": 3159,
+    "status": "up",
+    "uptime": "99.26%",
+    "uptimeDay": "66.28%",
+    "uptimeWeek": "95.18%",
+    "uptimeMonth": "97.06%",
+    "uptimeYear": "99.40%",
+    "time": 1523,
+    "timeDay": 1491,
+    "timeWeek": 1357,
+    "timeMonth": 3106,
     "timeYear": 1576,
     "dailyMinutesDown": {
       "2026-01-29": 42,
@@ -26,7 +26,7 @@
       "2026-10-21": 557,
       "2026-10-31": 458,
       "2026-11-02": 346,
-      "2026-11-29": 0
+      "2026-11-29": 486
     }
   },
   {
