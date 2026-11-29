@@ -4,9 +4,9 @@
     "url": "https://www.gsi.de",
     "icon": "https://icons.duckduckgo.com/ip3/www.gsi.de.ico",
     "slug": "gsi-de",
-    "status": "up",
+    "status": "down",
     "uptime": "99.28%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.16%",
     "uptimeYear": "99.50%",
@@ -25,7 +25,8 @@
       "2026-10-22": 630,
       "2026-10-21": 557,
       "2026-10-31": 458,
-      "2026-11-02": 346
+      "2026-11-02": 346,
+      "2026-11-29": 0
     }
   },
   {
